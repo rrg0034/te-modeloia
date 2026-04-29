@@ -1,0 +1,40 @@
+texto,categoria
+no me funciona el wifi,internet
+no tengo conexion a internet,internet
+el wifi va muy lento,internet
+internet no funciona,internet
+no puedo conectarme a la red,internet
+he olvidado mi contraseña,contrasena
+no recuerdo mi clave,contrasena
+quiero cambiar la contraseña,contrasena
+no puedo iniciar sesion,contrasena
+mi usuario esta bloqueado,contrasena
+la impresora no imprime,impresora
+la impresora esta desconectada,impresora
+no sale el documento por la impresora,impresora
+la impresora tiene papel atascado,impresora
+no imprime en color,impresora
+no puedo entrar al correo,correo
+el correo no carga,correo
+no recibo emails,correo
+no puedo enviar correos,correo
+mi bandeja no sincroniza,correo
+la vpn no conecta,vpn
+no puedo acceder por vpn,vpn
+la conexion vpn falla,vpn
+no entra la vpn,vpn
+la vpn se desconecta,vpn
+el ordenador va muy lento,rendimiento
+el pc tarda mucho en arrancar,rendimiento
+las aplicaciones van lentas,rendimiento
+el equipo se queda bloqueado,rendimiento
+mi ordenador se congela,rendimiento
+el wifi no carga paginas,internet
+la red va fatal,internet
+no puedo entrar con mi clave,contrasena
+la contraseña no me deja acceder,contrasena
+mi impresora no responde,impresora
+outlook no sincroniza,correo
+la vpn me da error de conexion,vpn
+el portatil va muy lento,rendimiento
+problemas de conexion, internet
